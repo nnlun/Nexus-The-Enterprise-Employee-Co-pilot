@@ -1,0 +1,18 @@
+{
+    "kim": {
+      "name": "Kim",
+      "role": "Senior Designer",
+      "department": "Design",
+      "manager": "Bob",
+      "preferences": {
+        "meeting_time": "morning",
+        "software_needs": "Creative Cloud"
+      }
+    },
+    "lee": {
+      "name": "Lee",
+      "role": "Software Engineer",
+      "department": "Engineering",
+      "manager": "Sarah"
+    }
+  }

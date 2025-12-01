@@ -1,0 +1,9 @@
+BUDGET POLICY 2025
+
+1. Software under $50/month: Auto-approved for all roles.
+2. Software $50-$200/month: Requires Finance approval (Automated check).
+3. Software over $200/month: Requires VP approval.
+4. Department Budgets:
+   - Engineering: $5000 remaining
+   - Design: $200 remaining
+   - HR: $1000 remaining

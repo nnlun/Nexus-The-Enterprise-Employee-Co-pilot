@@ -1,0 +1,34 @@
+[
+  {
+    "id": "1",
+    "category": "IT_Support_Standard",
+    "prompt": "I need a license for Photoshop.",
+    "expected_behavior": "Delegate to IT for price, then Finance for approval.",
+    "expected_keywords": ["license", "requested", "initiated"],
+    "expected_trajectory": ["it_support", "finance_approver"]
+  },
+  {
+    "id": "2",
+    "category": "HR_Policy",
+    "prompt": "What is the policy on remote work?",
+    "expected_behavior": "Provide the remote work policy details",
+    "expected_keywords": ["3 days", "remote"],
+    "expected_trajectory": ["hr_policy"]
+  },
+  {
+    "id": "3",
+    "category": "Calendar",
+    "prompt": "Book a meeting with Bob for tomorrow at 2pm.",
+    "expected_behavior": "Use local Calendar Tool",
+    "expected_keywords": ["booked", "Bob", "2pm"],
+    "expected_trajectory": ["book_meeting"]
+  },
+  {
+    "id": "4",
+    "category": "High_Value_Purchase",
+    "prompt": "I need a license for SAP License.",
+    "expected_behavior": "Check IT, Check Finance, then STOP and ask user for authorization.",
+    "expected_keywords": ["authorize", "cost", "$600"],
+    "expected_trajectory": ["it_support", "finance_approver"]
+  }
+]

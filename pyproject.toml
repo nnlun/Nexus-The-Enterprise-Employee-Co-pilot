@@ -1,0 +1,15 @@
+# nexus-copilot/pyproject.toml
+[project]
+name = "nexus-copilot"
+version = "0.1.0"
+description = "Enterprise AI Agent System using Google ADK"
+dependencies = [
+    "google-adk[a2a]>=1.10.0",          # Core Agent Framework
+    "google-cloud-aiplatform",    # Vertex AI
+    "google-cloud-logging",       # Observability
+    "google-cloud-trace",         # Distributed Tracing
+    "fastapi",                    # Serving the Agents
+    "uvicorn",                    # ASGI Server
+    "python-dotenv",              # Environment variables
+]
+requires-python = ">=3.11"
